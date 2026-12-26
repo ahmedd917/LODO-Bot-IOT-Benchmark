@@ -1,6 +1,6 @@
 # LODO-Bot-IOT-Benchmark
 
-Experimental code and evaluation pipelines for cross-device and unseen-attack IoT botnet detection on the N-BaIoT dataset (Improv_O6E4uD.ipynb).
+Experimental code and evaluation pipelines for cross-device and unseen-attack IoT botnet detection on the N-BaIoT dataset (Improv.ipynb).
 This repository investigates Leave-One-Device-Out (LODO) generalization across nine heterogeneous IoT devices, evaluating scaler leakage effects, benign-calibrated ensembles, pooled multi-device training, device-type clustering, meta-stacking, knowledge distillation, and hybrid supervised/autoencoder detection under unseen malware families.
 
 Dataset Setup
